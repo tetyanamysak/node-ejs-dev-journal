@@ -3,6 +3,10 @@ A responsive web application demonstrating the implementation of Node.js and Exp
 
 ---
 
+**Live demo:** https://node-ejs-dev-journal.onrender.com
+
+The demo may take a minute to wake up.
+
 ## Screenshots
 
 ### 📱 Responsive Homepage
@@ -17,7 +21,7 @@ A responsive web application demonstrating the implementation of Node.js and Exp
 
 </details>
 
-## Desktop Version & Error Page 
+## Desktop Version & Error Page
 
 - Desktop Version
   ![Homepage Desktop](screenshots/homepage-desktop.png)
